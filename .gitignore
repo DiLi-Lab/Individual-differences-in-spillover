@@ -18,6 +18,10 @@ yarn-error.log*
 
 *.RData
 
+# rendered README preview
+README.html
+README_files/
+
 # Editor directories and files
 .idea
 .vscode
