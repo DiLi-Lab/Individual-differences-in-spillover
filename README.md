@@ -1,9 +1,10 @@
 # Individual differences in spillover
 
-![paper](https://img.shields.io/static/v1?label=paper&message=under%20review&color=orange)
+[![paper](https://img.shields.io/static/v1?label=paper&message=Journal%20of%20Memory%20and%20Language&color=brightgreen)](https://doi.org/10.1016/j.jml.2026.104823)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.jml.2026.104823-blue)](https://doi.org/10.1016/j.jml.2026.104823)
 
 
-This repository contains code for the paper: *Individual Differences in Spillover During Naturalistic Reading*
+This repository contains code for the paper: *[Individual differences in spillover during naturalistic reading](https://doi.org/10.1016/j.jml.2026.104823)*, published in *Journal of Memory and Language*.
 
 ## Data and models
 
@@ -74,4 +75,16 @@ Note, in the model formulas, `c1` and `c2` are indicators for the two reading co
 
 ## Citation
 
-To be added.
+Ding, C., Wilcox, E. G., & Jäger, L. A. (2027). Individual differences in spillover during naturalistic reading. *Journal of Memory and Language, 152*, Article 104823. https://doi.org/10.1016/j.jml.2026.104823
+
+```bibtex
+@article{ding2027spillover,
+  title   = {Individual differences in spillover during naturalistic reading},
+  author  = {Ding, Cui and Wilcox, Ethan Gotlieb and J{\"a}ger, Lena A.},
+  journal = {Journal of Memory and Language},
+  volume  = {152},
+  pages   = {104823},
+  year    = {2027},
+  doi     = {10.1016/j.jml.2026.104823}
+}
+```
