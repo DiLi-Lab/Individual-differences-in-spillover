@@ -41,6 +41,8 @@ models/
 
 Summary statistics and LaTeX tables are already in `results/` and do not require the OSF download.
 
+**Note on InDiCo surprisal.** Surprisal for the InDiCo dataset was computed from word forms without punctuation, because only unpunctuated words were available. This is unlikely to change the overall results of the study. If you reuse the InDiCo data, you may want to recompute surprisal with punctuation, depending on your research question.
+
 ## Repository structure
 
 ```text
